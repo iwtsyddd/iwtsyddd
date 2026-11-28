@@ -2,12 +2,12 @@
   
 ### projects:
 
-<a href="https://github.com/Socksicle/desktop"><b>Socksicle</b></a> — desktop proxy client for Windows and Linux, built on sing-box / Xray<br/>
+<a href="https://github.com/Socksicle/desktop"><b>Socksicle</b></a> desktop proxy client for Windows and Linux, built on sing-box / Xray<br/>
 <a href="https://github.com/Socksicle/desktop/releases"><img src="https://img.shields.io/github/v/release/Socksicle/desktop?include_prereleases&style=flat-square&label=latest" alt="Latest release" /></a>
 
 <br/>
 
-<a href="https://github.com/iwtsyddd/prsherpa"><b>prsherpa</b></a> — checks how reviewable your branch is before you open a PR
+<a href="https://github.com/iwtsyddd/prsherpa"><b>prsherpa</b></a> checks how reviewable your branch is before you open a PR
 
 <br/><br/>
 
