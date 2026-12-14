@@ -16,6 +16,8 @@
 
 <br/>
 
+<div align="center">
+  
 ## pet projects
 
 <table>
@@ -62,7 +64,7 @@
     </td>
   </tr>
 </table>
-
+</div>
 <br/>
 
 <div align="center">
