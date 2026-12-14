@@ -6,9 +6,9 @@
 
   <a href="https://iwtsd.online">website</a>
   &nbsp;·&nbsp;
-  <a href="https://t.me/ikikikikikikikikikkiki">telegram</a>
+  <a href="https://t.me/iwtsyddd">telegram</a>
   &nbsp;·&nbsp;
-  <a href="https://t.me/iwtsdev">channel</a>
+  <a href="https://t.me/iwtsddev">channel</a>
   &nbsp;·&nbsp;
   <a href="https://discord.com/users/745163148369068033">discord</a>
 
