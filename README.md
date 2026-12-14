@@ -4,8 +4,6 @@
 
   <samp>lalalallaal</samp>
 
-  <br/><br/>
-
   <a href="https://iwtsd.online">website</a>
   &nbsp;·&nbsp;
   <a href="https://t.me/ikikikikikikikikikkiki">telegram</a>
