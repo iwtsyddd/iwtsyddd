@@ -45,27 +45,6 @@
   </tr>
   <tr>
     <td align="center" valign="middle" width="80">
-      <a href="https://github.com/iwtsyddd/rift">
-        <img src="./rift.svg" width="64" alt="Rift"/>
-      </a>
-    </td>
-    <td align="left" valign="middle">
-      <a href="https://github.com/iwtsyddd/rift">
-        <b>Rift</b>
-      </a>
-      <br/>
-      Lightweight Wayland compositor with an integrated Eidos shell,
-      Lua customization and Vulkan rendering support.
-      <br/>
-      <sub>C++ · Wayland · Vulkan · Lua</sub>
-      <br/>
-      <a href="https://github.com/iwtsyddd/rift">Source ↗</a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/iwtsyddd/rift#readme">Documentation ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle" width="80">
       <h2>↳</h2>
     </td>
     <td align="left" valign="middle">
