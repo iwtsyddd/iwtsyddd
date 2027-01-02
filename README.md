@@ -3,7 +3,7 @@
 
   <h1>iwtsd</h1>
 
-  <samp>lalalallaal</samp>
+  <samp>i build desktop apps and stuff</samp>
 
   <a href="https://iwtsd.online">website</a>
   &nbsp;·&nbsp;
